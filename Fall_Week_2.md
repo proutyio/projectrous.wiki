@@ -1,4 +1,6 @@
 
+# First client meeting and deciding on a project name
+
 This was an exciting week for everyone!
 
 \--
