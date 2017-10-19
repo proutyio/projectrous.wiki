@@ -17,4 +17,4 @@ Thursday was our first client meeting. This was a lunch meeting at Mcmenamins on
 
 \--
 
-The rest of the week and through the weekend was filled with more discussion among team members on Slack. We discussed and voted on a group name. The group github and blog were created.
+The rest of the week and through the weekend was filled with more discussion among team members on Slack. We discussed and voted on a group name. 
