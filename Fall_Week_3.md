@@ -1,4 +1,4 @@
-## Productive week!
+## Productive week! Github, problem statements, TA meeting
 
 We started off the week by finalizing our group project name! Collaborative Threat Mitigation. A project github was created along with this wiki blog.
 
