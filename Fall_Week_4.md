@@ -1,6 +1,5 @@
 ## Final Problem Statements, Team Meeting, User Stories, HP Campus lunch and tour!!
 
-Week Summary:
 This week we have to finalize our group problem statement and send it to our client by Friday. Our client will need to verify that they received a copy of our problem statement.
 
 # 
