@@ -1,2 +1,3 @@
 
 ## Requirements Document! Requirements Document!
+This week has its work dedicated to the final draft of the software requirements document. By this, i mean the first draft should be reviewed and any suggestion coming from the client made available on the final draft. especially, how a user will be sending a task to either a monochrome printers or keeping the color printers on board for the regular job.
