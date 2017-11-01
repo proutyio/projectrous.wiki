@@ -1,6 +1,6 @@
-# Project ROUS 
-## Rodents Of Unusual Size
-##
-## Weekly Blog!
+# Project ROUS
+
+## **`Weekly Blog!`**
+
 Entries can be accessed by using the **Quick Link** section
 ![IoTImage](https://1usaeh37xc8k42ejdw3evw3c-wpengine.netdna-ssl.com/wp-content/uploads/2016/07/network-782707_640.png)
