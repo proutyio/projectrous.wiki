@@ -1,4 +1,4 @@
-# Collaborative Threat Mitigation: Social Devices Working to Mitigate Security Threats
+# Rodents Of Unusual Size(ROUS)
 
 ## Weekly Blog!
 Entries can be accessed by using the **Quick Link** section
