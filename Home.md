@@ -1,4 +1,4 @@
-# Rodents Of Unusual Size(ROUS)
+# Rodents Of Unusual Size (ROUS)
 
 ## Weekly Blog!
 Entries can be accessed by using the **Quick Link** section
