@@ -1,5 +1,5 @@
 ## Technology Review Document/Individual Assignment
-this week 7 is to dive a little bit more into the project. After sharing the constituent components of the ROUS system among team members,  who each will research three different technologies associate with each assigned component. 
-The important work at this level is to not only find to collect those technologies but to choose one and provide the reason why that technology was chosen.
+this week 7, the team has to dig a little bit more into the ROUS project Te. After sharing the constituent components of the ROUS system each group member will personally conduct a research to get three different technologies for the three parts of the system he was assigned to work on.To mean, 9 different technologies per member.
+ At this level, the bulk of the work will consist of not only find to collect the required pieces of technology but after analysis to make the best choice among each set of technologies.
 
-The technology review engages individually each group member to the research phase, and then compare each collection of technologies related to each part, pick up one and finally, end the document with the conclusion section. 
+The technology review part is written individually by the members of the group as the ROUS system Technology Reviewed document. 
