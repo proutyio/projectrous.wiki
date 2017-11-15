@@ -6,3 +6,4 @@
 * [Fall-Week 5](https://github.com/RodentsOfUnusualSize/RodentsOfUnusualSize/wiki/Fall_Week_5)		
 * [Fall-Week 6](https://github.com/RodentsOfUnusualSize/RodentsOfUnusualSize/wiki/Fall_Week_6)
 * [Fall-Week 7](https://github.com/RodentsOfUnusualSize/RodentsOfUnusualSize/wiki/Fall_Week_7)
+* [Fall-Week 8](https://github.com/RodentsOfUnusualSize/RodentsOfUnusualSize/wiki/Fall_Week_8)
